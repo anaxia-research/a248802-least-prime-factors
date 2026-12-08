@@ -1,0 +1,12 @@
+name = "A248802"
+defaultTargets = ["A248802"]
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+
+[[lean_lib]]
+name = "A248802"
